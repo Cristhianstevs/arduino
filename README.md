@@ -19,112 +19,112 @@ Quero aprender a criar meus próprios projetos, e não apenas copiar códigos e 
 
 O kit possui **244 peças e conjuntos**, considerando as quantidades conferidas. Acessórios que fazem parte de um mesmo conjunto, como os braços do servo, não foram contados separadamente.
 
-**Legenda:** <input type="checkbox" checked/> = peça catalogada e quantidade conferida. A marca indica a conferência do inventário; não significa que todos os componentes foram testados ou que todas as especificações de fábrica são conhecidas. Para peças sem inscrição, registrei as características observadas e, quando disponíveis, as medições.
+**Legenda:** ✅ = peça catalogada e quantidade conferida. A marca indica a conferência do inventário; não significa que todos os componentes foram testados ou que todas as especificações de fábrica são conhecidas. Para peças sem inscrição, registrei as características observadas e, quando disponíveis, as medições.
 
 ### 1.1. Placas e alimentação
 
-| Componente            |  Qtd. | Modelo / informações técnicas                                       |            Conferido            |
-| --------------------- | ----: | ------------------------------------------------------------------- | :-----------------------------: |
-| Arduino Uno           |     1 | Placa compatível UNO R3; Atmel ATmega328P; interface USB ATmega16U2 | <input type="checkbox" checked> |
-| Protoboard grande     |     1 | 830 pontos: 630 centrais e 200 de alimentação; 16,5 × 5,5 cm        | <input type="checkbox" checked> |
-| Prototype Shield      |     1 | Para UNO; com mini protoboard                                       | <input type="checkbox" checked> |
-| Módulo de alimentação |     1 | HW-131; saídas selecionáveis de 3,3 V e 5 V                         | <input type="checkbox" checked> |
-| Conector de bateria   |     1 | 9 V; plugue DC; bateria não inclusa                                 | <input type="checkbox" checked> |
-| Cabo USB              |     1 | USB-A para USB-B                                                    | <input type="checkbox" checked> |
-| **Subtotal**          | **6** |                                                                     |                                 |
+| Componente            |  Qtd. | Modelo / informações técnicas                                       | Conferido |
+| --------------------- | ----: | ------------------------------------------------------------------- | :-------: |
+| Arduino Uno           |     1 | Placa compatível UNO R3; Atmel ATmega328P; interface USB ATmega16U2 |    ✅     |
+| Protoboard grande     |     1 | 830 pontos: 630 centrais e 200 de alimentação; 16,5 × 5,5 cm        |    ✅     |
+| Prototype Shield      |     1 | Para UNO; com mini protoboard                                       |    ✅     |
+| Módulo de alimentação |     1 | HW-131; saídas selecionáveis de 3,3 V e 5 V                         |    ✅     |
+| Conector de bateria   |     1 | 9 V; plugue DC; bateria não inclusa                                 |    ✅     |
+| Cabo USB              |     1 | USB-A para USB-B                                                    |    ✅     |
+| **Subtotal**          | **6** |                                                                     |           |
 
 ### 1.2. LEDs
 
-| Componente   |   Qtd. | Modelo / informações técnicas                              |            Conferido            |
-| ------------ | -----: | ---------------------------------------------------------- | :-----------------------------: |
-| LED verde    |      5 | 2 terminais                                                | <input type="checkbox" checked> |
-| LED azul     |      5 | 2 terminais                                                | <input type="checkbox" checked> |
-| LED vermelho |      5 | 2 terminais                                                | <input type="checkbox" checked> |
-| LED amarelo  |      5 | 2 terminais                                                | <input type="checkbox" checked> |
-| LED branco   |      5 | 2 terminais (corpo transparente)                           | <input type="checkbox" checked> |
-| LED RGB      |      1 | 4 terminais; cátodo comum; pinagem observada: R, GND, G, B | <input type="checkbox" checked> |
-| **Subtotal** | **26** |                                                            |                                 |
+| Componente   |   Qtd. | Modelo / informações técnicas                              | Conferido |
+| ------------ | -----: | ---------------------------------------------------------- | :-------: |
+| LED verde    |      5 | 2 terminais                                                |    ✅     |
+| LED azul     |      5 | 2 terminais                                                |    ✅     |
+| LED vermelho |      5 | 2 terminais                                                |    ✅     |
+| LED amarelo  |      5 | 2 terminais                                                |    ✅     |
+| LED branco   |      5 | 2 terminais (corpo transparente)                           |    ✅     |
+| LED RGB      |      1 | 4 terminais; cátodo comum; pinagem observada: R, GND, G, B |    ✅     |
+| **Subtotal** | **26** |                                                            |           |
 
 ### 1.3. Resistores
 
-| Componente    |    Qtd. | Resistência |            Conferido            |
-| ------------- | ------: | ----------: | :-----------------------------: |
-| Resistor 100R |      10 |       100 Ω | <input type="checkbox" checked> |
-| Resistor 220R |      10 |       220 Ω | <input type="checkbox" checked> |
-| Resistor 330R |      10 |       330 Ω | <input type="checkbox" checked> |
-| Resistor 1K   |      10 |     1.000 Ω | <input type="checkbox" checked> |
-| Resistor 2K   |      10 |     2.000 Ω | <input type="checkbox" checked> |
-| Resistor 5K1  |      10 |     5.100 Ω | <input type="checkbox" checked> |
-| Resistor 10K  |      10 |    10.000 Ω | <input type="checkbox" checked> |
-| Resistor 47K  |      10 |    47.000 Ω | <input type="checkbox" checked> |
-| Resistor 100K |      10 |   100.000 Ω | <input type="checkbox" checked> |
-| Resistor 1M   |      10 | 1.000.000 Ω | <input type="checkbox" checked> |
-| **Subtotal**  | **100** |             |                                 |
+| Componente    |    Qtd. | Resistência | Conferido |
+| ------------- | ------: | ----------: | :-------: |
+| Resistor 100R |      10 |       100 Ω |    ✅     |
+| Resistor 220R |      10 |       220 Ω |    ✅     |
+| Resistor 330R |      10 |       330 Ω |    ✅     |
+| Resistor 1K   |      10 |     1.000 Ω |    ✅     |
+| Resistor 2K   |      10 |     2.000 Ω |    ✅     |
+| Resistor 5K1  |      10 |     5.100 Ω |    ✅     |
+| Resistor 10K  |      10 |    10.000 Ω |    ✅     |
+| Resistor 47K  |      10 |    47.000 Ω |    ✅     |
+| Resistor 100K |      10 |   100.000 Ω |    ✅     |
+| Resistor 1M   |      10 | 1.000.000 Ω |    ✅     |
+| **Subtotal**  | **100** |             |           |
 
 ### 1.4. Componentes eletrônicos
 
-| Componente                    |   Qtd. | Modelo / informações técnicas                                |            Conferido            |
-| ----------------------------- | -----: | ------------------------------------------------------------ | :-----------------------------: |
-| Botão tátil (push button)     |      5 | 4 terminais                                                  | <input type="checkbox" checked> |
-| Potenciômetro                 |      1 | B10K; 10 kΩ; com porca e arruela                             | <input type="checkbox" checked> |
-| Buzzer ativo                  |      1 | TMB12A05; tensão nominal de 5 V                              | <input type="checkbox" checked> |
-| Buzzer passivo                |      1 | 15 Ω medidos nos dois sentidos; tensão nominal não informada | <input type="checkbox" checked> |
-| Diodo                         |      2 | 1N4007 MIC                                                   | <input type="checkbox" checked> |
-| Transistor NPN                |      1 | S8050 D 331                                                  | <input type="checkbox" checked> |
-| Transistor PNP                |      1 | S8550 D 331                                                  | <input type="checkbox" checked> |
-| Circuito integrado L293D      |      1 | L293D; 16 pinos                                              | <input type="checkbox" checked> |
-| Circuito integrado SN74HC595N |      1 | SN74HC595N; 16 pinos; registrador de deslocamento de 8 bits  | <input type="checkbox" checked> |
-| Relé                          |      1 | Songle SRD-05VDC-SL-C; bobina de 5 V; componente avulso      | <input type="checkbox" checked> |
-| **Subtotal**                  | **15** |                                                              |                                 |
+| Componente                    |   Qtd. | Modelo / informações técnicas                                | Conferido |
+| ----------------------------- | -----: | ------------------------------------------------------------ | :-------: |
+| Botão tátil (push button)     |      5 | 4 terminais                                                  |    ✅     |
+| Potenciômetro                 |      1 | B10K; 10 kΩ; com porca e arruela                             |    ✅     |
+| Buzzer ativo                  |      1 | TMB12A05; tensão nominal de 5 V                              |    ✅     |
+| Buzzer passivo                |      1 | 15 Ω medidos nos dois sentidos; tensão nominal não informada |    ✅     |
+| Diodo                         |      2 | 1N4007 MIC                                                   |    ✅     |
+| Transistor NPN                |      1 | S8050 D 331                                                  |    ✅     |
+| Transistor PNP                |      1 | S8550 D 331                                                  |    ✅     |
+| Circuito integrado L293D      |      1 | L293D; 16 pinos                                              |    ✅     |
+| Circuito integrado SN74HC595N |      1 | SN74HC595N; 16 pinos; registrador de deslocamento de 8 bits  |    ✅     |
+| Relé                          |      1 | Songle SRD-05VDC-SL-C; bobina de 5 V; componente avulso      |    ✅     |
+| **Subtotal**                  | **15** |                                                              |           |
 
 ### 1.5. Sensores
 
-| Componente                      |   Qtd. | Modelo / informações técnicas                                                         |            Conferido            |
-| ------------------------------- | -----: | ------------------------------------------------------------------------------------- | :-----------------------------: |
-| LDR                             |      4 | Fotoresistor; cabeça 5 × 4 × 2 mm; pernas de 2,8 cm; sem inscrição                    | <input type="checkbox" checked> |
-| Termistor NTC                   |      1 | Diâmetro 2 mm; pernas de 2,7 cm; 7,5 kΩ medidos à temperatura ambiente; sem inscrição | <input type="checkbox" checked> |
-| Sensor de inclinação            |      1 | SW-520D; 2 terminais                                                                  | <input type="checkbox" checked> |
-| Sensor ultrassônico             |      1 | HC-SR04                                                                               | <input type="checkbox" checked> |
-| Sensor de temperatura e umidade |      1 | DHT11                                                                                 | <input type="checkbox" checked> |
-| Sensor de som                   |      1 | Módulo com LM393; pinos A0, G, + e D0; tipo KY-038                                    | <input type="checkbox" checked> |
-| Sensor de nível de água         |      1 | Módulo com trilhas expostas                                                           | <input type="checkbox" checked> |
-| Receptor infravermelho          |      1 | Módulo com receptor marcado 1838; 3 pinos                                             | <input type="checkbox" checked> |
-| **Subtotal**                    | **11** |                                                                                       |                                 |
+| Componente                      |   Qtd. | Modelo / informações técnicas                                                         | Conferido |
+| ------------------------------- | -----: | ------------------------------------------------------------------------------------- | :-------: |
+| LDR                             |      4 | Fotoresistor; cabeça 5 × 4 × 2 mm; pernas de 2,8 cm; sem inscrição                    |    ✅     |
+| Termistor NTC                   |      1 | Diâmetro 2 mm; pernas de 2,7 cm; 7,5 kΩ medidos à temperatura ambiente; sem inscrição |    ✅     |
+| Sensor de inclinação            |      1 | SW-520D; 2 terminais                                                                  |    ✅     |
+| Sensor ultrassônico             |      1 | HC-SR04                                                                               |    ✅     |
+| Sensor de temperatura e umidade |      1 | DHT11                                                                                 |    ✅     |
+| Sensor de som                   |      1 | Módulo com LM393; pinos A0, G, + e D0; tipo KY-038                                    |    ✅     |
+| Sensor de nível de água         |      1 | Módulo com trilhas expostas                                                           |    ✅     |
+| Receptor infravermelho          |      1 | Módulo com receptor marcado 1838; 3 pinos                                             |    ✅     |
+| **Subtotal**                    | **11** |                                                                                       |           |
 
 ### 1.6. Telas e controles
 
-| Componente                    |  Qtd. | Modelo / informações técnicas                                             |            Conferido            |
-| ----------------------------- | ----: | ------------------------------------------------------------------------- | :-----------------------------: |
-| Display LCD                   |     1 | 1602A V2.0; 16 × 2 caracteres; interface paralela de 16 pinos             | <input type="checkbox" checked> |
-| Display de 7 segmentos        |     1 | 5161AS; 1 dígito; 10 pinos; cátodo comum (referência técnica)             | <input type="checkbox" checked> |
-| Display de 4 dígitos          |     1 | 3461BS-1 (marcação adicional 632); 12 pinos; ânodo comum (família 3461BS) | <input type="checkbox" checked> |
-| Joystick                      |     1 | Módulo X/Y                                                                | <input type="checkbox" checked> |
-| Teclado matricial             |     1 | 4 × 4; 16 teclas                                                          | <input type="checkbox" checked> |
-| Controle remoto infravermelho |     1 | 17 teclas; pilha CR2025, 3 V                                              | <input type="checkbox" checked> |
-| **Subtotal**                  | **6** |                                                                           |                                 |
+| Componente                    |  Qtd. | Modelo / informações técnicas                                             | Conferido |
+| ----------------------------- | ----: | ------------------------------------------------------------------------- | :-------: |
+| Display LCD                   |     1 | 1602A V2.0; 16 × 2 caracteres; interface paralela de 16 pinos             |    ✅     |
+| Display de 7 segmentos        |     1 | 5161AS; 1 dígito; 10 pinos; cátodo comum (referência técnica)             |    ✅     |
+| Display de 4 dígitos          |     1 | 3461BS-1 (marcação adicional 632); 12 pinos; ânodo comum (família 3461BS) |    ✅     |
+| Joystick                      |     1 | Módulo X/Y                                                                |    ✅     |
+| Teclado matricial             |     1 | 4 × 4; 16 teclas                                                          |    ✅     |
+| Controle remoto infravermelho |     1 | 17 teclas; pilha CR2025, 3 V                                              |    ✅     |
+| **Subtotal**                  | **6** |                                                                           |           |
 
 ### 1.7. Motores e acessórios
 
-| Componente               |  Qtd. | Modelo / informações técnicas                       |            Conferido            |
-| ------------------------ | ----: | --------------------------------------------------- | :-----------------------------: |
-| Microservo               |     1 | SG90; 9 g; com braços e parafusos                   | <input type="checkbox" checked> |
-| Motor de passo           |     1 | 28BYJ-48; 5 V DC                                    | <input type="checkbox" checked> |
-| Driver de motor de passo |     1 | Módulo ULN2003                                      | <input type="checkbox" checked> |
-| Motor DC                 |     1 | 2 fios; sem inscrição; tensão nominal não informada | <input type="checkbox" checked> |
-| Hélice                   |     1 | Para motor DC                                       | <input type="checkbox" checked> |
-| **Subtotal**             | **5** |                                                     |                                 |
+| Componente               |  Qtd. | Modelo / informações técnicas                       | Conferido |
+| ------------------------ | ----: | --------------------------------------------------- | :-------: |
+| Microservo               |     1 | SG90; 9 g; com braços e parafusos                   |    ✅     |
+| Motor de passo           |     1 | 28BYJ-48; 5 V DC                                    |    ✅     |
+| Driver de motor de passo |     1 | Módulo ULN2003                                      |    ✅     |
+| Motor DC                 |     1 | 2 fios; sem inscrição; tensão nominal não informada |    ✅     |
+| Hélice                   |     1 | Para motor DC                                       |    ✅     |
+| **Subtotal**             | **5** |                                                     |           |
 
 ### 1.8. Fios jumper
 
-| Componente               |   Qtd. | Comprimento                         |            Conferido            |
-| ------------------------ | -----: | ----------------------------------- | :-----------------------------: |
-| Macho–macho pequeno      |     49 | 10 cm                               | <input type="checkbox" checked> |
-| Macho–macho médio        |      8 | 15 cm                               | <input type="checkbox" checked> |
-| Macho–macho grande       |      4 | 20 cm                               | <input type="checkbox" checked> |
-| Macho–macho muito grande |      4 | 25 cm                               | <input type="checkbox" checked> |
-| Fêmea–macho              |     10 | 20 cm                               | <input type="checkbox" checked> |
-| Fêmea–fêmea              |      0 | Não incluso no kit                  | <input type="checkbox" checked> |
-| **Subtotal**             | **75** | **65 macho–macho e 10 fêmea–macho** |                                 |
+| Componente               |   Qtd. | Comprimento                         | Conferido |
+| ------------------------ | -----: | ----------------------------------- | :-------: |
+| Macho–macho pequeno      |     49 | 10 cm                               |    ✅     |
+| Macho–macho médio        |      8 | 15 cm                               |    ✅     |
+| Macho–macho grande       |      4 | 20 cm                               |    ✅     |
+| Macho–macho muito grande |      4 | 25 cm                               |    ✅     |
+| Fêmea–macho              |     10 | 20 cm                               |    ✅     |
+| Fêmea–fêmea              |      0 | Não incluso no kit                  |    ✅     |
+| **Subtotal**             | **75** | **65 macho–macho e 10 fêmea–macho** |           |
 
 ### 1.9. Inscrições adicionais registradas
 
